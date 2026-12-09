@@ -11,3 +11,10 @@ jobs:
         run: echo "this is my first pipeline"
       - name: Ending Message
         run: echo "my CI/CD pipeline is successful"
+  test:
+    runs-on: windows-latest
+    steps:
+      - name: Welcome Message
+        run: echo "this is my first pipeline"
+      - name: Ending Message
+        run: echo "my CI/CD pipeline is successful"
