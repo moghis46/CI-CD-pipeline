@@ -2,7 +2,7 @@ name: first CI/CD pipeline
 on:
   push:
     branches:
-      - main
+      - master
 jobs:
   lint:
     runs-on: ubuntu-latest
