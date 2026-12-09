@@ -12,6 +12,7 @@ jobs:
       - name: Ending Message
         run: echo "my CI/CD pipeline is successful"
   test:
+    needs: lint
     runs-on: windows-latest
     steps:
       - name: Welcome Message
@@ -19,6 +20,7 @@ jobs:
       - name: Ending Message
         run: echo "my CI/CD pipeline is successful"
   build:
+    needs: test
     runs-on: macos-latest
     steps:
       - name: Welcome Message
